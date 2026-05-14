@@ -150,7 +150,7 @@ export default function Home() {
         <header className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.25em] text-primary">Full-stack foundation</p>
-            <h1 className="mt-1 text-4xl font-black tracking-tight text-ink">BugBoard App v2</h1>
+            <h1 className="mt-1 text-4xl font-black tracking-tight text-ink">Sathiya's Board</h1>
             <p className="mt-2 max-w-2xl text-sm font-medium text-muted">
               Project and ticket management app with Docker-ready full-stack structure.
             </p>
