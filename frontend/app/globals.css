@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #eef3f9;
+  color: #10213b;
+}
+
+input, textarea, select {
+  outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #1f63ff;
+  box-shadow: 0 0 0 3px rgba(31, 99, 255, 0.12);
+}
